@@ -21,3 +21,9 @@ La revisión bibliográfica destaca que las redes definidas por software (SDN) o
 
 Referencias 
 
+P. Alcívar y M. Navia, "Comparativa entre red tradicional y red definida por software: Caso de estudio ESPAM MFL", RISTI, vol. 1, n.º 1, p. 90, 2020.
+
+
+M. A. Barrera Pérez y N. Y. Serrato Losada. "Estado del arte en redes definidas por software (SDN) - hdl:11349/15613". Repositorio Institucional Universidad Distrital - RIUD.
+
+I. Bernal y D. Mejia. "Vista de Las Redes Definidas por Software y los Desarrollos Sobre Esta Temática en la Escuela Politécnica Nacional". Revista Politécnica. https://revistapolitecnica.epn.edu.ec/ojs2/index.php/revista_politecnica2/article/view/610/pdf
