@@ -6,6 +6,7 @@ En la primera parte, se construyó una red completa con varios conmutadores capa
 ![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/8d15ebec-9052-4892-92a7-d4c7cede6495)
 
 Imagen de referencia de la topología:
+
 <img width="328" alt="Screenshot 2023-05-18 at 10 19 47 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/f605a15c-d1e5-465e-9aea-bbcc0b996568">
 
 
@@ -30,6 +31,7 @@ A continuación se puede ver en el controlador como se reenvia todo el tráfico 
 <img width="787" alt="Screenshot 2023-05-18 at 10 30 21 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/91cb17b0-6149-4807-bca5-2165549c79d2">
 
 Seguido a esto, se hizo la respectiva programación que prohibe todo paquete ICMP que llegue de hnotrust.
+
 <img width="739" alt="Screenshot 2023-05-18 at 10 36 05 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/add9bb85-3f00-4203-a2eb-fc10aafaa5d5">
 
 
