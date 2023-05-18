@@ -40,3 +40,15 @@ Para la parte 2, se extendió el código de la parte 1 para implementar un route
 Esto requiere una implementación de forma dinámica. No puede instalar rutas estáticas al inicio. En su lugar, el router aprendió qué puertos y qué direcciones L2 corresponden a direcciones L3 particulares, y se instalaron las reglas apropiadas en el switch cores21 dinámicamente.
 
 <img width="1083" alt="Screenshot 2023-05-18 at 11 37 39 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/9014e767-a002-4fce-abe8-1f3f801b5583">
+
+
+En resumen, la implementación realizará lo siguiente:
+
+* Manejar el tráfico ARP en múltiples subredes (sin reenvío)
+* Generar respuestas ARP válidas cuando sea necesario
+* Reenviar tráfico IP a través de redes L2 así como dentro de ellas (lo que puede requerir actualizar la cabecera L2)
+* Aprender dinámicamente la topología L3 de la red (qué subredes son accesibles en qué puertos) a través del tráfico ARP snooping (u otro método).
+* Permitir que todos los hosts se comuniquen bidireccionalmente con el servidor y entre sí después de que se hayan aprendido las direcciones de destino.
+* Evitar que hnotrust1 envíe tráfico IP a serv1
+* Evitar que hnotrust1 envíe ICMP a cualquiera de los hosts regulares (h10, h20, etc.) o serv1
+* Permitir comunicación IP bidireccional entre hosts regulares (h10, h20, etc.) y hnotrust1
