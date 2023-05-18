@@ -36,3 +36,8 @@ Seguido a esto, se hizo la respectiva programación que prohibe todo paquete ICM
 <img width="739" alt="Screenshot 2023-05-18 at 10 36 05 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/add9bb85-3f00-4203-a2eb-fc10aafaa5d5">
 
 
+### Parte 2
+
+Para la parte 2, se extendió el código de la parte 1 para implementar un router de nivel 3 más realista a partir del switch cores21. Para la topología, de nuevo proporcionamos un archivo (part2.py). La diferencia entre las topologías part1.py y part2.py es que ya no hay un mapeo estático de direcciones L3<->L2 cargado en cada host, y la ruta por defecto 'h{N}0-eth0' fue cambiada a 'via 10.0.{N}.1' donde '10.0.{N}.1' es la dirección IP de la puerta de enlace (es decir, router) para esa subred en particular. Esto cambia efectivamente la red de una red conmutada (con hosts enviando a una dirección MAC) a una red enrutada (hosts enviando a una dirección IP que puede requerir una pasarela fuera de la red L2). Un a2part1controller mínimo no funcionará en esta nueva topología.
+
+Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator
