@@ -16,4 +16,4 @@ https://courses.cs.washington.edu/courses/cse461/21sp/slides/Section3-IntroMinin
 https://courses.cs.washington.edu/courses/csep561/22sp/projects/project1/
 https://courses.cs.washington.edu/courses/csep561/22sp/projects/project2/
 
-
+https://noxrepo.github.io/pox-doc/html/
