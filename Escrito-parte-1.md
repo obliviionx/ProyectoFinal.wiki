@@ -19,7 +19,7 @@ A pesar de estas limitaciones, SDN ha demostrado su potencial en diversos casos 
 
 La revisión bibliográfica destaca que las redes definidas por software (SDN) ofrecen ventajas como flexibilidad, automatización y programabilidad de la red. Sin embargo, también presentan desafíos como la dependencia del controlador y la seguridad. En términos de tendencias y futuras investigaciones, se observa un creciente interés en variantes de SDN, como SD-WAN y SD-LAN, que buscan aplicar los principios de SDN en entornos de área amplia y área local, respectivamente. Estos enfoques tienen como objetivo mejorar la eficiencia y flexibilidad de las redes empresariales. Asimismo, se destaca la importancia de abordar los desafíos de seguridad en SDN, desarrollando soluciones y políticas que protejan de manera efectiva los activos y la infraestructura de red.
 
-Referencias 
+****Referencias 
 
 P. Alcívar y M. Navia, "Comparativa entre red tradicional y red definida por software: Caso de estudio ESPAM MFL", RISTI, vol. 1, n.º 1, p. 90, 2020.
 
