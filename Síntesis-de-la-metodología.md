@@ -41,6 +41,9 @@ Esto requiere una implementación de forma dinámica. No puede instalar rutas es
 
 <img width="1083" alt="Screenshot 2023-05-18 at 11 37 39 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/9014e767-a002-4fce-abe8-1f3f801b5583">
 
+En este caso, ya que no se puede instalar rutas estáticas en cores21 al inicio. El router debe aprender qué puertos y qué direcciones L2 corresponden a direcciones L3 particulares. Esto se implementó con las reglas apropiadas en el switch cores21 dinámicamente, como puede verse a continuación siguiendo las recomendaciones de la lectura recomendada. En este caso, pudo ser inferida procesando el contenido de los mensajes ARP recibidos.
+![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/039d31a2-ab84-4590-b66b-08908ea25209)
+
 
 En resumen, la implementación realizará lo siguiente:
 
@@ -52,3 +55,5 @@ En resumen, la implementación realizará lo siguiente:
 * Evitar que hnotrust1 envíe tráfico IP a serv1
 * Evitar que hnotrust1 envíe ICMP a cualquiera de los hosts regulares (h10, h20, etc.) o serv1
 * Permitir comunicación IP bidireccional entre hosts regulares (h10, h20, etc.) y hnotrust1
+
+
