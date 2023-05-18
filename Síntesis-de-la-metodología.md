@@ -44,6 +44,10 @@ Esto requiere una implementación de forma dinámica. No puede instalar rutas es
 En este caso, ya que no se puede instalar rutas estáticas en cores21 al inicio. El router debe aprender qué puertos y qué direcciones L2 corresponden a direcciones L3 particulares. Esto se implementó con las reglas apropiadas en el switch cores21 dinámicamente, como puede verse a continuación siguiendo las recomendaciones de la lectura recomendada. En este caso, pudo ser inferida procesando el contenido de los mensajes ARP recibidos.
 ![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/039d31a2-ab84-4590-b66b-08908ea25209)
 
+Los paquetes no manejados por las reglas del enrutador serán reenviados a este método para ser gestionados por el controlador, como se evidencia a continuación:
+
+![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/d5aa0863-fab8-42a0-b860-acff2346d837)
+
 
 En resumen, la implementación realizará lo siguiente:
 
