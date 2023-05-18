@@ -4,11 +4,9 @@ En este proyecto se utilizó Virtualbox, Mininet y Pox (controlador SDN de códi
 ### Parte 1
 En la primera parte, se construyó una red completa con varios conmutadores capaces de gestionar el tráfico en una topología estática. Y en la segunda parte, se implementará un enrutador IP de aprendizaje de capa 3 que gestione ARP y enrute el tráfico dinámicamente entre subredes.
 
+Imagen de referencia de la topología:
 ![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/8d15ebec-9052-4892-92a7-d4c7cede6495)
 
-Imagen de referencia de la topología:
-
-<img width="328" alt="Screenshot 2023-05-18 at 10 19 47 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/f605a15c-d1e5-465e-9aea-bbcc0b996568">
 
 
 En este proyecto se debe permitir la transmisión de tráfico entre todos los hosts autorizados de la empresa. Se permite inundar en el tráfico en los routers secundarios (s1,s2,s3,dcs31) utilizando un puerto de destino of.OFPP_FLOOD. Sin embargo, en el router central (cores21) se especificarán los puertos específicos para todo el tráfico IP. 
@@ -18,7 +16,7 @@ Además, mientras que todos los hosts autorizados deberían poder comunicarse en
 Bloquear todo el tráfico IP desde hnotrust1 a serv1, mientras se sigue permitiendo a los hosts normales (h10, h20, etc.) comunicarse con hnotrust1.
 Para evitar que Internet descubra las direcciones IP internas, se quiere bloquear todo el tráfico ICMP desde hnotrust1 hacia los hosts normales (h10, h20, etc.) y serv1.
 
-
+<img width="328" alt="Screenshot 2023-05-18 at 10 19 47 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/f605a15c-d1e5-465e-9aea-bbcc0b996568">
 
 En este caso, creamos un controlador Pox con las siguientes características: 
 
