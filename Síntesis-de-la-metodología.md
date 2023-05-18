@@ -35,13 +35,13 @@ Seguido a esto, se hizo la respectiva programación que prohibe todo paquete ICM
 
 ### Parte 2
 
-Para la parte 2, se extendió el código de la parte 1 para implementar un router de nivel 3 más realista a partir del switch cores21. Para la topología, de nuevo proporcionamos un archivo (part2.py). La diferencia entre las topologías part1.py y part2.py es que ya no hay un mapeo estático de direcciones L3<->L2 cargado en cada host, y la ruta por defecto 'h{N}0-eth0' fue cambiada a 'via 10.0.{N}.1' donde '10.0.{N}.1' es la dirección IP de la puerta de enlace (es decir, router) para esa subred en particular. Esto cambió la red de una red conmutada (con hosts enviando a una dirección MAC) a una red enrutada (hosts enviando a una dirección IP que puede requerir una pasarela fuera de la red L2). 
+Para la parte 2, se extendió el código de la parte 1 para implementar un router de nivel 3 más realista a partir del switch cores21. Para la topología, de nuevo proporcionamos un archivo (part2.py). La diferencia entre las topologías part1.py y part2.py es que ya no hay un mapeo estático de direcciones Capa3<->Capa2 cargado en cada host, y la ruta por defecto 'h{N}0-eth0' fue cambiada a 'via 10.0.{N}.1' donde '10.0.{N}.1' es la dirección IP de la puerta de enlace (es decir, router) para esa subred en particular. Esto cambió la red de una red conmutada (con hosts enviando a una dirección MAC) a una red enrutada (hosts enviando a una dirección IP que puede requerir una pasarela fuera de la red Capa2). 
 
-Esto requiere una implementación de forma dinámica. No puede instalar rutas estáticas al inicio. En su lugar, el router aprendió qué puertos y qué direcciones L2 corresponden a direcciones L3 particulares, y se instalaron las reglas apropiadas en el switch cores21 dinámicamente.
+Esto requiere una implementación de forma dinámica. No puede instalar rutas estáticas al inicio. En su lugar, el router aprendió qué puertos y qué direcciones Capa2 corresponden a direcciones Capa3 particulares, y se instalaron las reglas apropiadas en el switch cores21 dinámicamente.
 
 <img width="1083" alt="Screenshot 2023-05-18 at 11 37 39 AM" src="https://github.com/obliviionx/ProyectoFinal/assets/93276000/9014e767-a002-4fce-abe8-1f3f801b5583">
 
-En este caso, ya que no se puede instalar rutas estáticas en cores21 al inicio. El router debe aprender qué puertos y qué direcciones L2 corresponden a direcciones L3 particulares. Esto se implementó con las reglas apropiadas en el switch cores21 dinámicamente, como puede verse a continuación siguiendo las recomendaciones de la lectura recomendada. En este caso, pudo ser inferida procesando el contenido de los mensajes ARP recibidos.
+En este caso, ya que no se puede instalar rutas estáticas en cores21 al inicio. El router debe aprender qué puertos y qué direcciones Capa2 corresponden a direcciones Capa3 particulares. Esto se implementó con las reglas apropiadas en el switch cores21 dinámicamente, como puede verse a continuación siguiendo las recomendaciones de la lectura recomendada. En este caso, pudo ser inferida procesando el contenido de los mensajes ARP recibidos.
 ![image](https://github.com/obliviionx/ProyectoFinal/assets/87861344/039d31a2-ab84-4590-b66b-08908ea25209)
 
 
@@ -51,8 +51,8 @@ En resumen, la implementación realizará lo siguiente:
 
 * Manejar el tráfico ARP en múltiples subredes (sin reenvío)
 * Generar respuestas ARP válidas cuando sea necesario
-* Reenviar tráfico IP a través de redes L2 así como dentro de ellas (lo que puede requerir actualizar la cabecera L2)
-* Aprender dinámicamente la topología L3 de la red (qué subredes son accesibles en qué puertos) a través del tráfico ARP snooping (u otro método).
+* Reenviar tráfico IP a través de redes Capa2 así como dentro de ellas (lo que puede requerir actualizar la cabecera Capa2)
+* Aprender dinámicamente la topología Capa3 de la red (qué subredes son accesibles en qué puertos) a través del tráfico ARP snooping (u otro método).
 * Permitir que todos los hosts se comuniquen bidireccionalmente con el servidor y entre sí después de que se hayan aprendido las direcciones de destino.
 * Evitar que hnotrust1 envíe tráfico IP a serv1
 * Evitar que hnotrust1 envíe ICMP a cualquiera de los hosts regulares (h10, h20, etc.) o serv1
